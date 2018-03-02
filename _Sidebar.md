@@ -1,6 +1,6 @@
 **Wiki**
 
-[Home](https://github.com/sgloutnikov/NeterraProxy/wiki)
+* [Home](https://github.com/sgloutnikov/NeterraProxy/wiki)
 
 **Инсталиране**
 
