@@ -14,7 +14,7 @@ Settings > Playback > Decoder > HW+:
 
 ![](https://raw.githubusercontent.com/sgloutnikov/NeterraProxy/master/screenshots/pp-epg.png)
 
-Ако искате да сменяте групите по бързо, отметнете 'Show channel groups as folders' в GUI настройките. Сега когато избирате канал и натиснете наляво ще излезе списък с всички групи.
+Ако искате да сменяте групите по бързо, отметнете 'Show channel groups as folders' в GUI настройките. Сега когато избирате канал и натиснете наляво ще излезе списък с всички групи (включително и предавания от видеотеката ако не сте отметнали VOD при добавянето им).
 
 ![](https://raw.githubusercontent.com/sgloutnikov/NeterraProxy/master/screenshots/pp-groupfolders.png)
 
