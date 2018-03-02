@@ -9,3 +9,7 @@
 * Settings > Playback > Decoder > HW+:
 
 ![PerfectPlayer4](https://raw.githubusercontent.com/sgloutnikov/NeterraProxy/master/screenshots/pp4.png)
+
+За да покажете справочника натиснете Show EPG от настройките на който и да е канал:
+
+![](https://raw.githubusercontent.com/sgloutnikov/NeterraProxy/master/screenshots/pp-epg.png)
