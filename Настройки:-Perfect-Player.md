@@ -10,6 +10,12 @@
 
 ![PerfectPlayer4](https://raw.githubusercontent.com/sgloutnikov/NeterraProxy/master/screenshots/pp4.png)
 
-За да покажете справочника натиснете Show EPG от настройките на който и да е канал:
+За да включите справочника натиснете Show EPG от настройките на който и да е канал:
 
 ![](https://raw.githubusercontent.com/sgloutnikov/NeterraProxy/master/screenshots/pp-epg.png)
+
+Ако искате да сменяте групите по бързо, отметнете 'Show channel groups as folders' в GUI настройките. Сега когато избирате канал и натиснете наляво ще излезе списък с всички групи.
+
+![](https://raw.githubusercontent.com/sgloutnikov/NeterraProxy/master/screenshots/pp-groupfolders.png)
+
+Ако натиснете наляво докато гледате някой канал, Perfect Player ще смени на предищният гледан канал--така можете да сменяте между 2 канала бързо.
