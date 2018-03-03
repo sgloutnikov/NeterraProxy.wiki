@@ -3,8 +3,8 @@
 Нужно е първо да маркирате предаванията които искате да гледате на запис като любими (отбелязани със сърце) на http://neterra.tv/videos. След това ще имате достъп до тях през видеотека плейлист-а. Всяко предаване ще бъде в собствена група.
 
 * На Живо: http://localhost:8889/playlist.m3u8
-* Видеотека (VOD): http://localhost:8889/epg.xml
-* Справичник (XMLTV): http://localhost:8889/vod.m3u8
+* Видеотека (VOD): http://localhost:8889/vod.m3u8
+* Справичник (XMLTV): http://localhost:8889/epg.xml
 
 
 <p align="center">NeterraProxy и Perfect Player:<br>
