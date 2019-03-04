@@ -4,6 +4,7 @@
 
 * На Живо: http://localhost:8889/playlist.m3u8
 * Видеотека (VOD): http://localhost:8889/vod.m3u8
+* Time Shift: http://localhost:8889/timeshift.m3u8
 * Справичник (XMLTV): http://localhost:8889/epg.xml
 
 
